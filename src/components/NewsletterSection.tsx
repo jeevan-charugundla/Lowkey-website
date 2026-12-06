@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { EditorialHeading } from "@/components/EditorialHeading";
 import {
   ArrowRight,
   BookOpen,
@@ -154,9 +155,15 @@ export function NewsletterSection() {
           <span className="h-px w-8 bg-[#C69A83]/50" aria-hidden="true" />
         </div>
 
-        <h2 className="mt-3.5 font-instrument text-[38px] font-normal leading-[1.08] tracking-[-0.015em] text-[#F7EBDD] sm:text-[48px] lg:text-[54px]">
-          Good things, <span className="italic">in your inbox.</span>
-        </h2>
+        <EditorialHeading
+          as="h2"
+          align="center"
+          tone="ivory"
+          primary="Good things,"
+          accent="in your inbox."
+          underlineAccent
+          className="mt-3.5"
+        />
 
         <p className="mx-auto mt-3.5 max-w-[470px] font-manrope text-[14.5px] leading-[1.7] text-[#F7EBDD]/80 sm:text-[15.5px]">
           New finds, little rituals, expert care tips and thoughtful updates.

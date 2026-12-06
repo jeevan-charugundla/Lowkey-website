@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { EditorialHeading } from "@/components/EditorialHeading";
 
 type CollectionCardItem = {
   title: string;
@@ -60,9 +61,15 @@ export function CollectionShowcase() {
             <span className="h-px w-10 bg-[#C69A83]/70" aria-hidden="true" />
           </div>
 
-          <h2 className="mt-3 font-instrument text-[38px] font-normal leading-[1.1] tracking-[-0.015em] text-[#570819] sm:text-[48px] lg:text-[52px]">
-            Explore Our Collection
-          </h2>
+          <EditorialHeading
+            as="h2"
+            align="center"
+            tone="burgundy"
+            primary="Explore"
+            accent="the essentials."
+            underlineAccent
+            className="mt-3"
+          />
 
           <p className="mt-3 font-manrope text-[14px] leading-[1.7] text-[#351018]/80 sm:text-[15px]">
             Find the little essentials that make everyday care feel special.

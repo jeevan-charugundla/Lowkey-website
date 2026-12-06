@@ -1,5 +1,7 @@
 "use client";
 
+import { EditorialHeading } from "@/components/EditorialHeading";
+
 export function BrandPhilosophy() {
   return (
     <section
@@ -37,9 +39,13 @@ export function BrandPhilosophy() {
       </svg>
 
       <div className="relative z-10 mx-auto max-w-[780px] px-5 text-center sm:px-8">
-        <h2 className="font-instrument text-[32px] font-normal leading-[1.15] text-[#F7EBDD] sm:text-[42px] lg:text-[46px]">
-          A little less complicated. A little more thoughtful.
-        </h2>
+        <EditorialHeading
+          as="h2"
+          align="center"
+          tone="ivory"
+          primary="Thoughtful care,"
+          accent="for everyday life."
+        />
         <p className="mx-auto mt-4 max-w-[580px] font-manrope text-[14.5px] leading-[1.7] text-[#F7EBDD]/85 sm:text-[15.5px]">
           LOWKEY brings together simple skincare and everyday healthcare
           essentials so you can take care of yourself, your way.

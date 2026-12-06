@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { EditorialHeading } from "@/components/EditorialHeading";
 import {
   resolveCustomerStories,
   type StoryCategory,
@@ -30,14 +31,20 @@ export function CustomerStoriesPage() {
     >
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
         {/* Customer Stories Hero Intro */}
-        <header className="mx-auto max-w-[660px] text-center">
-          <span className="inline-block font-manrope text-[13px] font-bold uppercase tracking-[0.22em] text-[#570819] sm:text-[14px] lg:text-[15px]">
+        <header className="mx-auto max-w-[780px] text-center">
+          <span className="inline-block font-manrope text-[12px] font-bold uppercase tracking-[0.22em] text-[#570819] sm:text-[13px]">
             REAL STORIES, REAL ROUTINES
           </span>
-          <h2 className="mt-2.5 font-manrope text-[26px] font-semibold leading-[1.2] tracking-[-0.02em] text-[#351018] sm:text-[32px] lg:text-[36px]">
-            A little care. A little more confidence.
-          </h2>
-          <p className="mt-3 font-manrope text-[14px] leading-[1.7] text-[#351018]/80 sm:text-[15px]">
+          <EditorialHeading
+            as="h2"
+            align="center"
+            tone="burgundy"
+            primary="A little care."
+            accent="A little more confidence."
+            underlineAccent
+            className="mt-3"
+          />
+          <p className="mt-4 font-manrope text-[15px] font-normal leading-[1.7] text-[#351018]/80 sm:text-[16px]">
             Hear from our customers about their everyday care with LOWKEY.
           </p>
         </header>

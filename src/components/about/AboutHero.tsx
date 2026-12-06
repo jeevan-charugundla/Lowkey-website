@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import { EditorialHeading } from "@/components/EditorialHeading";
 
 export function AboutHero() {
   return (
@@ -25,9 +26,15 @@ export function AboutHero() {
             <span className="h-px w-10 bg-[#C69A83]" aria-hidden="true" />
           </div>
 
-          <h1 className="mt-4 font-instrument text-[42px] font-normal leading-[1.06] tracking-[-0.015em] text-[#570819] sm:text-[54px] lg:text-[62px]">
-            Care that <span className="italic">feels like you.</span>
-          </h1>
+          <EditorialHeading
+            as="h1"
+            align="left"
+            tone="burgundy"
+            primary="Care that"
+            accent="feels like you."
+            underlineAccent
+            className="mt-4"
+          />
 
           <p className="mt-4 max-w-[430px] font-manrope text-[15px] leading-[1.7] text-[#351018]/85 sm:text-[16px]">
             Thoughtful everyday beauty and healthcare essentials that fit into

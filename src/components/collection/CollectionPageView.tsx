@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { EditorialHeading } from "@/components/EditorialHeading";
 import {
   ArrowRight,
   ChevronDown,
@@ -204,10 +205,15 @@ export function CollectionPageView({
             </span>
             <span className="h-px w-10 bg-[#C69A83]" aria-hidden="true" />
           </div>
-          <h1 className="mt-2.5 font-instrument text-[38px] font-normal leading-[1.08] tracking-[-0.015em] text-[#351018] sm:text-[48px] lg:text-[54px]">
-            {headingPrefix}{" "}
-            <span className="italic text-[#570819]">{headingItalic}</span>
-          </h1>
+          <EditorialHeading
+            as="h1"
+            align="left"
+            tone="burgundy"
+            primary={headingPrefix}
+            accent={headingItalic}
+            underlineAccent
+            className="mt-2.5"
+          />
           <p className="mt-3 font-manrope text-[14.5px] leading-[1.7] text-[#351018]/80 sm:text-[15.5px]">
             {description}
           </p>
