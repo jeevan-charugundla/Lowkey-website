@@ -52,7 +52,7 @@ export function ProductPurchasePanel({
         {product.type}
       </span>
 
-      <h1 className="mt-3 font-instrument text-[34px] font-normal leading-[1.1] tracking-[-0.015em] text-[#351018] sm:text-[44px]">
+      <h1 className="mt-3 font-manrope text-[28px] font-bold leading-[1.16] tracking-[-0.02em] text-[#351018] sm:text-[36px]">
         {product.name}
       </h1>
 
