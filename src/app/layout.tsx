@@ -21,6 +21,9 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   title: "LOWKEY — Beauty, Healthcare & Everyday Wellness",
   description: "Discover thoughtful beauty, skincare and wellness essentials with LOWKEY.",
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
